@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MysticMotors.Server/1.0.0": {
+        "dependencies": {
+          "LiteNetLib": "2.1.4"
+        },
+        "runtime": {
+          "MysticMotors.Server.dll": {}
+        }
+      },
+      "LiteNetLib/2.1.4": {
+        "runtime": {
+          "lib/net8.0/LiteNetLib.dll": {
+            "assemblyVersion": "2.1.4.0",
+            "fileVersion": "2.1.4.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MysticMotors.Server/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LiteNetLib/2.1.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KWlxvMw3Urpqj9joD96LRiK+LC62pQNs/zkXRJc+rHnxgkGp+vV703xzDrxRmv+V1YhCFfIGzs5nrVWtREIlyA==",
+      "path": "litenetlib/2.1.4",
+      "hashPath": "litenetlib.2.1.4.nupkg.sha512"
+    }
+  }
+}

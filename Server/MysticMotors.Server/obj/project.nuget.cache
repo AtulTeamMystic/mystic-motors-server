@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "mAubNXe834A=",
+  "success": true,
+  "projectFilePath": "D:\\mystic motors\\mystic-motors-optimised\\Server\\MysticMotors.Server\\MysticMotors.Server.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zod\\.nuget\\packages\\litenetlib\\2.1.4\\litenetlib.2.1.4.nupkg.sha512"
+  ],
+  "logs": []
+}
